@@ -11,14 +11,14 @@ project:
     surrogate, not a proof of the original Conjecture 5. The repository also
     contains a roadmap toward the original conjecture.
   authors:
-    - "LNTisNotaTree"
+    - "hyuandxia"
   license: "Apache-2.0"
 
 sources:
   - title: "Conjecture 5 and Lean Version Conjecture 5′"
-    id: "https://github.com/LNTisNotaTree/Conjecture5/blob/main/docs/STATEMENT.md"
+    id: "https://github.com/hyuandxia/Conjecture5/blob/main/docs/STATEMENT.md"
     authors:
-      - "LNTisNotaTree"
+      - "hyuandxia"
     type: "manuscript"
     location: "Conjecture 5′ (qualitative averaged version)"
     relationship: "formalizes"
