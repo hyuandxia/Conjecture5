@@ -1,5 +1,8 @@
 # Statement and scope
 
+The original concise note is preserved as
+[conjecture5_lean_variant_concise.md](conjecture5_lean_variant_concise.md).
+
 ## Original Conjecture 5
 
 > **Conjecture 5 (Deep Self-Play Convergence Conditions).** AlphaZero-style
