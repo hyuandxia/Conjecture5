@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ComparatorChallenges.Conjecture5",
+  "solution_module": "Conjecture5",
+  "theorem_names": [
+    "DeepSelfPlay.conjecture5"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

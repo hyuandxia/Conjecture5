@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+# formalization.yaml (v0.4): repo-root metadata for formalization projects.
+version: "v0.4"
+
+project:
+  name: "Conjecture5"
+  description: >-
+    This project formalizes a qualitative, averaged version of Conjecture 5 on
+    deep self-play for finite two-player zero-sum games. It is a weakened
+    surrogate, not a proof of the original Conjecture 5. The repository also
+    contains a roadmap toward the original conjecture.
+  authors:
+    - "LNTisNotaTree"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Conjecture 5 and Lean Version Conjecture 5′"
+    id: "https://github.com/LNTisNotaTree/Conjecture5/blob/main/docs/STATEMENT.md"
+    authors:
+      - "LNTisNotaTree"
+    type: "manuscript"
+    location: "Conjecture 5′ (qualitative averaged version)"
+    relationship: "formalizes"
+    note: >-
+      The formalization proves a qualitative, averaged, finite zero-sum
+      surrogate. It does not prove the original convergence-rate claim, the
+      current-policy interpretation, or the general-game case.
+
+related_formalizations:
+  - id: "https://github.com/openai/NavierStokesAndEuler"
+    relationship: "builds-on"
+    note: >-
+      The repository layout and the Comparator challenge pattern follow the
+      OpenAI NavierStokesAndEuler formalization repository.
+
+classification:
+  msc2020:
+    - "91A26"
+    - "68T05"
+
+status:
+  scope: >-
+    Qualitative averaged formalization for finite two-player zero-sum games,
+    under abstract network, search, and historical-opponent error assumptions.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - description: >-
+        Qualitative convergence of the equal-weight historical average
+        strategies to ε-Nash under vanishing network, search, and
+        historical-opponent errors.
+      declaration: "DeepSelfPlay.conjecture5"
+      file: "Conjecture5/Proof.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "ComparatorChallenges/Conjecture5.json"
+
+review:
+  status: "self-assessed"
+
+alignment:
+  namespaces:
+    - "DeepSelfPlay"
+  statements:
+    - source: "Conjecture 5′ (qualitative averaged version)"
+      lean: "DeepSelfPlay.conjecture5"
+      module: "Conjecture5.Proof"
+      status: "proved"
+
+acknowledgements: >-
+  Thank you to the authors of Lean 4 and Mathlib, and to OpenAI's
+  NavierStokesAndEuler repository for the repository structure.
